@@ -8,6 +8,10 @@ Este projeto tem como objetivo automatizar cenários de teste da API pública de
 
 A automação foi desenvolvida utilizando **Cypress**, com foco em **boas práticas de organização, reutilização e legibilidade dos testes**.
 
+![Cypress](https://img.shields.io/badge/tested%20with-Cypress-04C38E)
+![Status](https://img.shields.io/badge/status-Em%20Desenvolvimento-yellow)
+![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)
+
 ---
 
 # 🧪 📌 Objetivo
